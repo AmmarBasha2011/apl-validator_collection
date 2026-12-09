@@ -1,20 +1,20 @@
 {
-  "name": "validator_collection",
-  "package": "validator-collection",
-  "version": "1.0.0",
-  "title": "مكتبة validator_collection — مكتبة validator_collection للغة APL للغة APL",
-  "description": "مكتبة validator_collection للغة APL. كلمات عربية للغة APL تلف حزمة validator_collection.",
-  "entry": "validator_collection_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "validator-collection"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "validator_collection"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-validator_collection"
+ "name": "validator_collection",
+ "package": "validator-collection",
+ "version": "1.0.0",
+ "title": "مكتبة validator_collection للغة APL",
+ "description": "مكتبة validator_collection للغة APL. كلمات عربية للغة APL تلف حزمة validator_collection.",
+ "entry": "validator_collection_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "validator-collection"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "validator_collection"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-validator_collection"
 }
